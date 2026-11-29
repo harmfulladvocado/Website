@@ -66,7 +66,7 @@ export const Header: React.FC = () => {
     <header className={`header ${menuOpen ? 'header--open' : ''}`.trim()}>
       <div className="header__inner">
         <a className="header__brand" href="/" onClick={closeMenu}>
-          <img alt="" aria-hidden="true" className="header__avatar" height="32" src="/images/pfp.svg" width="32" />
+          <img alt="" aria-hidden="true" className="header__avatar" height="32" src="./images/pfp.svg" width="32" />
           <span className="header__brand-name">{site.name}</span>
         </a>
         <nav aria-label="Primary" className="header__nav" id="primary-navigation">
