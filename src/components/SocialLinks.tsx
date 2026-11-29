@@ -26,7 +26,7 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({ links }) => (
               aria-hidden="true"
               className="socials__image"
               height="22"
-              src="/images/spigotmc.ico"
+              src="./images/spigotmc.ico"
               width="22"
             />
           )}

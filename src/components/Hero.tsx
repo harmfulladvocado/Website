@@ -40,7 +40,7 @@ export const Hero: React.FC = () => {
             className="hero__avatar"
             decoding="async"
             height="160"
-            src="/images/pfp.svg"
+            src="./images/pfp.svg"
             width="160"
           />
         </div>
