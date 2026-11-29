@@ -10,7 +10,7 @@ import { SkipLink } from './components/SkipLink.tsx'
 import { SkillsSection } from './components/SkillsSection.tsx'
 import { ThemeProvider } from './hooks/useTheme.tsx'
 
-const HOME_PATHS = ['/', '/index.html']
+const HOME_PATHS = ['/', '/index.html', '/Website', '/Website/index.html']
 
 const isHomePath = (pathname: string): boolean => {
   const normalized = pathname.replace(/\/+$/, '') || '/'
