@@ -37,15 +37,15 @@
       "actions": [
         {
           "external": true,
-          "href": "https://github.com/scp222thj/MalumMenu",
-          "label": "view branch"
+          "href": "https://github.com/harmfulladvocado/Hidden-meteor",
+          "label": "source"
         }
       ],
-      "description": "An easy-to-use Among Us utility menu with a simple GUI and a lot of useful modules.",
+      "description": "A Minecraft utility mod, with additions to make it nearly completely invisible.",
       "featured": false,
-      "id": "malummenu",
-      "name": "MalumMenu",
-      "tag": "c#"
+      "id": "hidden-Meteor",
+      "name": "Hidden-Meteor",
+      "tag": "java"
     },
     {
       "actions": [
